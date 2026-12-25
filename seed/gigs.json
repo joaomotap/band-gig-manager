@@ -1,0 +1,8 @@
+[
+  { "id": "2026-06-20-casa-capitao", "country": "PT", "status": "scheduled", "visibility": "published", "date": "2026-06-20", "venue": "Casa Capitão", "city": "Lisboa" },
+  { "id": "2026-06-27-piolho", "country": "PT", "status": "scheduled", "visibility": "published", "date": "2026-06-27", "venue": "Piolho", "city": "Praia da Tocha" },
+  { "id": "2026-07-07-cir-cafe-lungo", "country": "PT", "status": "scheduled", "visibility": "published", "date": "2026-07-07", "venue": "Cir. Café Lungo", "city": "Coimbra" },
+  { "id": "2026-07-11-festival-contramao", "country": "PT", "status": "scheduled", "visibility": "published", "date": "2026-07-11", "venue": "Festival Contramão", "city": "Leiria" },
+  { "id": "2026-07-17-fabrica-braco-de-prata", "country": "PT", "status": "scheduled", "visibility": "published", "date": "2026-07-17", "venue": "Fábrica Braço de Prata", "city": "Lisboa" },
+  { "id": "2026-07-30-maus-habitos", "country": "PT", "status": "scheduled", "visibility": "published", "date": "2026-07-30", "venue": "Maus Hábitos", "city": "Porto" }
+]
